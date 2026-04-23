@@ -20,5 +20,13 @@ public class Main {
 
         miAgente.interactuar("Dime un chiste corto.");
 
+        System.out.println("---");
+
+
+        // Estrategia agregada
+        miAgente.setModelo(new Phi3Strategy());
+
+        miAgente.interactuar("Dame una recomendación de estudio.");
+
     }
 }
