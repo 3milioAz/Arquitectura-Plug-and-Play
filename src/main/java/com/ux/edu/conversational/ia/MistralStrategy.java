@@ -5,15 +5,19 @@ package com.ux.edu.conversational.ia;
 public class MistralStrategy implements InteligenciaArtificialStrategy {
 
     @Override
-
     public String generarRespuesta(String prompt) {
 
-        return "[Mistral-Ollama]: Respuesta rápida generada para: " + prompt;
+        String lower = prompt.toLowerCase();
 
+        if (lower.contains("chiste")) {
+            return "[Mistral]: Generando humor... respondiendo acerca de: " + prompt;
+        }
+
+        return "[Mistral]: Respuesta rápida... respondiendo acerca de: " + prompt;
     }
 
     @Override
-
-    public String getNombreModelo() { return "Mistral"; }
-
+    public String getNombreModelo() {
+        return "Mistral";
+    }
 }

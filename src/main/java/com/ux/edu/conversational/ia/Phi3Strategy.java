@@ -5,12 +5,18 @@ public class Phi3Strategy implements InteligenciaArtificialStrategy {
 
     @Override
     public String generarRespuesta(String prompt) {
-        return "[Phi3-Ollama]: Procesando solicitud: " + prompt;
+
+        String lower = prompt.toLowerCase();
+
+        if (lower.contains("estudio")) {
+            return "[Phi3]: Dando recomendaciones... respondiendo acerca de: " + prompt;
+        }
+
+        return "[Phi3]: Explicación equilibrada... respondiendo acerca de: " + prompt;
     }
 
     @Override
     public String getNombreModelo() {
         return "Phi3";
     }
-
 }

@@ -4,28 +4,32 @@ public class AgenteConversacional {
 
     private InteligenciaArtificialStrategy modelo;
 
-    // El corazón del patrón: inyección de la estrategia
-
-    public void setModelo(InteligenciaArtificialStrategy nuevoModelo) {
-
-        this.modelo = nuevoModelo;
-
-        System.out.println("Cambiando cerebro a: " + nuevoModelo.getNombreModelo());
-
+    public void setModelo(InteligenciaArtificialStrategy modelo) {
+        this.modelo = modelo;
+        System.out.println("Modelo actual: " + modelo.getNombreModelo());
     }
 
     public void interactuar(String mensaje) {
 
         if (modelo == null) {
-
-            System.err.println("Error: No hay un modelo de IA cargado.");
-
+            System.out.println("No hay modelo seleccionado.");
             return;
-
         }
 
-        System.out.println(modelo.generarRespuesta(mensaje));
+        PromptBuilder builder = new PromptBuilder();
 
+        String prompt = builder
+                .setRol("Asistente inteligente")
+                .setInstruccion(mensaje)
+                .setFormato("Respuesta clara")
+                .build();
+
+        // Mostrar prompt
+        System.out.println(" ---------- Prompt ---------- \n" + prompt + "\n ---------------------------- ");
+
+        // Mostrar respuesta del agente
+        String respuesta = modelo.generarRespuesta(prompt);
+        System.out.println(respuesta);
     }
 
 }
