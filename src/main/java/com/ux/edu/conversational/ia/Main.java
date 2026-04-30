@@ -1,5 +1,8 @@
 package com.ux.edu.conversational.ia;
 
+import com.ux.edu.conversational.ia.AgenteConversacional;
+import com.ux.edu.conversational.ia.Phi3Strategy;
+
 public class Main {
 
     public static void main(String[] args) {

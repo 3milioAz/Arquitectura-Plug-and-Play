@@ -1,5 +1,8 @@
 package com.ux.edu.conversational.ia;
 
+import com.ux.edu.conversational.ia.InteligenciaArtificialStrategy;
+import com.ux.edu.conversational.ia.PromptBuilder;
+
 public class AgenteConversacional {
 
     private InteligenciaArtificialStrategy modelo;

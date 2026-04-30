@@ -2,6 +2,8 @@ package com.ux.edu.conversational.ia;
 
 // Estrategia 2: Mistral (Pensado para velocidad)
 
+import com.ux.edu.conversational.ia.InteligenciaArtificialStrategy;
+
 public class MistralStrategy implements InteligenciaArtificialStrategy {
 
     @Override

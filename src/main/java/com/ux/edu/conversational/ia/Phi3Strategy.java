@@ -1,5 +1,7 @@
 package com.ux.edu.conversational.ia;
 
+import com.ux.edu.conversational.ia.InteligenciaArtificialStrategy;
+
 // el modelo de Microsoft en Ollama
 public class Phi3Strategy implements InteligenciaArtificialStrategy {
 

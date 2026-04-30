@@ -2,6 +2,8 @@ package com.ux.edu.conversational.ia;
 
 // Estrategia 1: Llama3 (Pensado para razonamiento)
 
+import com.ux.edu.conversational.ia.InteligenciaArtificialStrategy;
+
 public class Llama3Strategy implements InteligenciaArtificialStrategy {
 
     @Override
